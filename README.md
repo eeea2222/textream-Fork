@@ -148,6 +148,9 @@ The macOS app target and the package compile the same folders. The iOS target an
 
 </details>
 
-## Credits
+## License and credits
 
-Based on [Textream](https://github.com/f/textream) by Fatih Kadir Akın. Released under the [MIT license](LICENSE).
+Textream Voice is open source under the [MIT license](LICENSE). You can use, change and share it, also commercially, as long as you keep the copyright and license notice.
+
+- Original [Textream](https://github.com/f/textream): copyright © 2026 Fatih Kadir Akın
+- Textream Voice changes in this fork: copyright © 2026 EFE AYDIN
