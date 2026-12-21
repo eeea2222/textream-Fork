@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+  <title id="t">Textream Voice</title>
+  <desc id="d">Dictation for macOS. A small island shows the recording, and a text window shows a transcript with speaker names.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0f2a2c"/></linearGradient>
+  </defs>
+  <rect width="1200" height="440" rx="24" fill="url(#bg)"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="64" y="172" font-size="60" font-weight="700" fill="#f8fafc">Textream Voice</text>
+    <text x="64" y="222" font-size="25" fill="#cbd5e1">Dictation that knows who is talking.</text>
+    <text x="64" y="256" font-size="25" fill="#cbd5e1">A macOS app and a Swift library.</text>
+    <g transform="translate(64 300)" fill="none" stroke="#475569">
+      <rect width="44" height="42" rx="9"/><rect x="54" width="44" height="42" rx="9"/><rect x="108" width="44" height="42" rx="9"/>
+    </g>
+    <g font-size="21" fill="#e2e8f0" text-anchor="middle"><text x="86" y="328">⌃</text><text x="140" y="328">⌥</text><text x="194" y="328">D</text></g>
+    <text x="234" y="328" font-size="19" fill="#94a3b8">starts and stops dictation</text>
+  </g>
+  <g transform="translate(700 56)">
+    <rect width="420" height="60" rx="30" fill="#000" stroke="#334155"/>
+    <circle cx="36" cy="30" r="12" fill="#f43f5e"/><rect x="31.500" y="25.500" width="9" height="9" rx="1.500" fill="#fff"/>
+    <text x="62" y="36" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#f8fafc">Listening · live typing</text>
+    <g transform="translate(312 30)" fill="#5eead4"><rect x="0" y="-4" width="4" height="8" rx="2"/><rect x="8" y="-8" width="4" height="16" rx="2"/><rect x="16" y="-13" width="4" height="26" rx="2"/><rect x="24" y="-7" width="4" height="14" rx="2"/><rect x="32" y="-15" width="4" height="30" rx="2"/><rect x="40" y="-10" width="4" height="20" rx="2"/><rect x="48" y="-17" width="4" height="34" rx="2"/><rect x="56" y="-9" width="4" height="18" rx="2"/><rect x="64" y="-6" width="4" height="12" rx="2"/><rect x="72" y="-3" width="4" height="6" rx="2"/></g>
+  </g>
+  <g transform="translate(660 142)">
+    <rect width="500" height="242" rx="16" fill="#111827" stroke="#334155"/>
+    <circle cx="24" cy="24" r="6" fill="#475569"/><circle cx="44" cy="24" r="6" fill="#475569"/><circle cx="64" cy="24" r="6" fill="#475569"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.500" fill="#e2e8f0">
+      <text x="26" y="78"><tspan fill="#5eead4">(Efe):</tspan> Shall we start with the budget?</text>
+      <text x="26" y="112"><tspan fill="#fbbf24">(unprofiled 1):</tspan> Yes, I have the numbers.</text>
+      <text x="26" y="146"><tspan fill="#c4b5fd">(unprofiled 2):</tspan> We need two computers.</text>
+      <text x="26" y="180"><tspan fill="#5eead4">(Efe):</tspan> Then let us order them.</text>
+      <rect x="26" y="200" width="2.500" height="20" fill="#5eead4"/>
+    </g>
+  </g>
+</svg>
